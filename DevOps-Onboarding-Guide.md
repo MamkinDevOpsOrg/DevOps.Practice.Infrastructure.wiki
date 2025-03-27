@@ -1,6 +1,3 @@
-
-# 🚀 DevOps Onboarding Guide
-
 This guide will help you get up and running as a **DevOps engineer** on this repository.
 
 ---
