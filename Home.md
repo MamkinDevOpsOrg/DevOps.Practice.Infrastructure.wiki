@@ -1,1 +1,1 @@
-Welcome to the DevOpsMentoring wiki!
+See [DevOps Onboarding Guide](./DevOps-Onboarding-Guide) to get started.
